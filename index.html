@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual de Blindagem Hormonal — Substâncias, Exames e Proteção</title>
+  <meta name="description" content="O Que 90% dos Praticantes Só Descobrem Depois Que o Eixo Hormonal Já Travou — E Como Blindar Seu Corpo Antes de Qualquer Decisão." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Moldura Científica Lateral (Sem malha/grade, centro limpo em preto predominante) -->
+  <div class="ambient-frame" aria-hidden="true">
+    <div class="ambient-mist ambient-mist--left"></div>
+    <div class="ambient-mist ambient-mist--right"></div>
+    <div class="cursor-aura" id="cursorAura"></div>
+
+    <!-- Lateral Esquerda: Dupla Hélice de DNA Inclinada (-14deg) -->
+    <div class="ambient-side ambient-side--left" id="ambientLeftWrap">
+      <svg class="ambient-dna-left" viewBox="0 0 220 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="dnaFrontGrad" x1="0" y1="0" x2="220" y2="760" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#991B1B"/>
+            <stop offset="50%" stop-color="#7F1D1D"/>
+            <stop offset="100%" stop-color="#5C1018"/>
+          </linearGradient>
+          <linearGradient id="dnaBackGrad" x1="0" y1="0" x2="220" y2="760" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#4A0D14"/>
+            <stop offset="50%" stop-color="#6B141D"/>
+            <stop offset="100%" stop-color="#3F0A10"/>
+          </linearGradient>
+          <linearGradient id="dnaGoldGlint" x1="20" y1="0" x2="180" y2="760" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#D49B38" stop-opacity="0.45"/>
+            <stop offset="50%" stop-color="#F6C85F" stop-opacity="0.25"/>
+            <stop offset="100%" stop-color="#D49B38" stop-opacity="0.4"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Pares de bases -->
+        <g stroke="rgba(185, 28, 28, 0.52)" stroke-width="2.2" stroke-linecap="round">
+          <line x1="68" y1="54" x2="152" y2="54"/>
+          <line x1="56" y1="92" x2="164" y2="92"/>
+          <line x1="68" y1="130" x2="152" y2="130"/>
+          <line x1="128" y1="206" x2="92" y2="206"/>
+          <line x1="164" y1="244" x2="56" y2="244"/>
+          <line x1="152" y1="282" x2="68" y2="282"/>
+          <line x1="68" y1="358" x2="152" y2="358"/>
+          <line x1="56" y1="396" x2="164" y2="396"/>
+          <line x1="68" y1="434" x2="152" y2="434"/>
+          <line x1="152" y1="510" x2="68" y2="510"/>
+          <line x1="164" y1="548" x2="56" y2="548"/>
+          <line x1="152" y1="586" x2="68" y2="586"/>
+          <line x1="68" y1="662" x2="152" y2="662"/>
+          <line x1="56" y1="700" x2="164" y2="700"/>
+        </g>
+
+        <!-- Pontos dourados discretos nos nós -->
+        <g fill="#D49B38" opacity="0.55">
+          <circle cx="110" cy="54" r="2.2"/>
+          <circle cx="96" cy="92" r="2"/>
+          <circle cx="124" cy="130" r="2.2"/>
+          <circle cx="110" cy="244" r="2.4"/>
+          <circle cx="94" cy="282" r="2"/>
+          <circle cx="122" cy="358" r="2.2"/>
+          <circle cx="108" cy="396" r="2.5"/>
+          <circle cx="110" cy="548" r="2.2"/>
+          <circle cx="96" cy="586" r="2"/>
+          <circle cx="114" cy="700" r="2.3"/>
+        </g>
+
+        <!-- Fita traseira e fita frontal -->
+        <path d="M138 16 C 192 66, 192 124, 110 172 C 28 220, 28 278, 110 326 C 192 374, 192 432, 110 480 C 28 528, 28 586, 110 634 C 192 682, 192 732, 146 754" stroke="url(#dnaBackGrad)" stroke-width="7" stroke-linecap="round"/>
+        <path d="M82 16 C 28 66, 28 124, 110 172 C 192 220, 192 278, 110 326 C 28 374, 28 432, 110 480 C 192 528, 192 586, 110 634 C 28 682, 28 732, 74 754" stroke="url(#dnaFrontGrad)" stroke-width="7.5" stroke-linecap="round"/>
+        <path d="M82 16 C 28 66, 28 124, 110 172 C 192 220, 192 278, 110 326 C 28 374, 28 432, 110 480 C 192 528, 192 586, 110 634 C 28 682, 28 732, 74 754" stroke="url(#dnaGoldGlint)" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- Lateral Direita: Estrutura Molecular Química / Hexagonal Inclinada (+15deg) -->
+    <div class="ambient-side ambient-side--right" id="ambientRightWrap">
+      <svg class="ambient-mol-right" viewBox="0 0 260 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="molWineStroke" x1="40" y1="20" x2="220" y2="620" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#991B1B"/>
+            <stop offset="55%" stop-color="#7F1D1D"/>
+            <stop offset="100%" stop-color="#5C1018"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Cadeia molecular hexagonal e pentagonal complementar -->
+        <g stroke="url(#molWineStroke)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+          <!-- Bloco superior (anéis esteroidais hexagonais) -->
+          <polygon points="150,48 196,74 196,126 150,152 104,126 104,74"/>
+          <polygon points="104,126 150,152 150,204 104,230 58,204 58,152" stroke="rgba(212, 155, 56, 0.45)"/>
+          <polygon points="150,152 196,178 196,230 150,256 104,230 104,178"/>
+          <polygon points="196,230 236,260 220,308 166,308 150,256"/>
+
+          <!-- Ponte de ligação central -->
+          <line x1="166" y1="308" x2="142" y2="358" stroke="rgba(212, 155, 56, 0.5)"/>
+          <line x1="196" y1="74" x2="236" y2="50"/>
+          <line x1="58" y1="204" x2="22" y2="224"/>
+
+          <!-- Bloco inferior hexagonal conectado -->
+          <polygon points="142,358 188,384 188,436 142,462 96,436 96,384"/>
+          <polygon points="96,436 142,462 142,514 96,540 50,514 50,462" stroke="rgba(212, 155, 56, 0.42)"/>
+          <polygon points="142,462 188,488 188,540 142,566 96,540 96,488"/>
+          <line x1="142" y1="566" x2="142" y2="612"/>
+          <line x1="188" y1="384" x2="228" y2="360"/>
+          <line x1="50" y1="514" x2="16" y2="534"/>
+        </g>
+
+        <!-- Ligações duplas sutis -->
+        <g stroke="rgba(212, 155, 56, 0.45)" stroke-width="1.3" stroke-linecap="round">
+          <line x1="150" y1="60" x2="186" y2="80"/>
+          <line x1="68" y1="158" x2="68" y2="198"/>
+          <line x1="142" y1="370" x2="178" y2="390"/>
+          <line x1="60" y1="468" x2="60" y2="508"/>
+        </g>
+
+        <!-- Nós atômicos em dourado discreto -->
+        <g fill="#D49B38" opacity="0.62">
+          <circle cx="150" cy="48" r="3"/>
+          <circle cx="196" cy="126" r="3.2"/>
+          <circle cx="150" cy="152" r="3.4"/>
+          <circle cx="104" cy="126" r="2.8"/>
+          <circle cx="104" cy="230" r="3"/>
+          <circle cx="150" cy="256" r="3.2"/>
+          <circle cx="166" cy="308" r="3"/>
+          <circle cx="142" cy="358" r="3.2"/>
+          <circle cx="188" cy="436" r="3"/>
+          <circle cx="142" cy="462" r="3.4"/>
+          <circle cx="96" cy="436" r="2.8"/>
+          <circle cx="142" cy="566" r="3"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Sticky Top Scarcity Bar (Brasília Timezone UTC-3) -->
+  <div class="scarcity-bar" role="region" aria-label="Oferta por tempo limitado">
+    <div class="container scarcity-inner">
+      <span class="scarcity-text">⏱️ Último dia para garantir</span>
+      <span class="scarcity-timer" id="brasiliaTimer" title="Horário oficial de Brasília (UTC-3)">--:--:--</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. HERO SECTION (100% Centered Single-Column Flow) -->
+    <section class="hero" id="hero">
+      <div class="container container--hero">
+        <div class="hero-brand-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+          <span>Manual de Blindagem Hormonal</span>
+        </div>
+
+        <div class="hero-headline-stage">
+          <div class="hero-eyebrow">
+            PROTOCOLO TÉCNICO DE MONITORAMENTO &amp; REDUÇÃO DE DANOS
+          </div>
+
+          <h1 class="hero-headline">
+            <span class="headline-block-1">
+              <span class="headline-white">O Que 90% dos Praticantes Só Descobrem Depois Que o </span><span class="headline-alert">Eixo Hormonal Já Travou</span><span class="headline-white"> —</span>
+            </span>
+            <span class="headline-block-2">
+              <span class="headline-silver">E Como </span><span class="headline-gold-bold">Blindar Seu Corpo</span><span class="headline-white"> Antes de Qualquer Decisão.</span>
+            </span>
+          </h1>
+
+          <div class="hero-divider" aria-hidden="true"></div>
+        </div>
+
+        <p class="hero-subheadline">
+          Aprenda a identificar sinais de alerta e estruturar o raciocínio de proteção hormonal antes que os colaterais apareçam.
+        </p>
+
+        <!-- Painel de Monitoramento de Biomarcadores -->
+        <div class="hero-mockup-wrap" aria-label="Painel de Monitoramento de Biomarcadores">
+          <div class="biomarker-panel">
+            <!-- Barra Superior do Painel -->
+            <div class="panel-header">
+              <div class="panel-header-left">
+                <div class="panel-header-icon" aria-hidden="true">
+                  <!-- Ícone dourado de gota com onda de pulso/eletrocardiograma -->
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F6C85F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2.5C12 2.5 5.5 10.2 5.5 14.8a6.5 6.5 0 0 0 13 0C18.5 10.2 12 2.5 12 2.5Z"/>
+                    <path d="M8.5 15.2h1.7l1-2.2 1.5 3.6 1.2-2.2h1.6"/>
+                  </svg>
+                </div>
+                <span class="panel-header-vsep" aria-hidden="true"></span>
+                <div class="panel-header-titles">
+                  <h2 class="panel-title">
+                    PAINEL DE MONITORAMENTO DE <span>BIOMARCADORES</span>
+                  </h2>
+                  <p class="panel-subtitle">
+                    Entenda os principais indicadores laboratoriais relacionados à saúde hormonal.
+                  </p>
+                </div>
+              </div>
+
+              <div class="panel-edu-badge">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+                <span>Informação Educativa</span>
+              </div>
+            </div>
+
+            <div class="panel-divider" aria-hidden="true"></div>
+
+            <!-- Corpo do Painel (2 Colunas Desktop / Empilhado Mobile) -->
+            <div class="panel-grid">
+              <!-- Coluna Esquerda: Card "Acompanhamento Geral" -->
+              <div class="panel-chart-card">
+                <div class="chart-card-head">
+                  <div class="chart-card-title">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6C85F" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                      <line x1="6" y1="20" x2="6" y2="12"/>
+                      <line x1="12" y1="20" x2="12" y2="6"/>
+                      <line x1="18" y1="20" x2="18" y2="10"/>
+                    </svg>
+                    <strong>Acompanhamento Geral</strong>
+                  </div>
+
+                  <div class="period-selector" role="tablist" aria-label="Selecionar período ilustrativo">
+                    <button type="button" class="period-btn is-active" data-period="1M" role="tab" aria-selected="true">1M</button>
+                    <button type="button" class="period-btn" data-period="3M" role="tab" aria-selected="false">3M</button>
+                    <button type="button" class="period-btn" data-period="6M" role="tab" aria-selected="false">6M</button>
+                    <button type="button" class="period-btn" data-period="1A" role="tab" aria-selected="false">1A</button>
+                  </div>
+                </div>
+
+                <div class="chart-svg-wrap">
+                  <svg id="bmChartSvg" class="biomarker-svg" viewBox="0 0 360 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico ilustrativo de acompanhamento geral de biomarcadores">
+                    <defs>
+                      <filter id="glowGreen" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="2.6" result="blur"/>
+                        <feMerge>
+                          <feMergeNode in="blur"/>
+                          <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                      </filter>
+                      <filter id="glowGold" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="2.4" result="blur"/>
+                        <feMerge>
+                          <feMergeNode in="blur"/>
+                          <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                      </filter>
+                      <linearGradient id="bmGreenArea" x1="0" y1="18" x2="0" y2="168" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#22C55E" stop-opacity="0.16"/>
+                        <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+
+                    <!-- Eixo Y: 0, 25, 50, 75, 100 + Linhas de grade horizontais -->
+                    <g font-family="JetBrains Mono, monospace" font-size="10" fill="#64748B" text-anchor="end">
+                      <text x="28" y="22">100</text>
+                      <line x1="38" y1="18" x2="342" y2="18" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+
+                      <text x="28" y="59.5">75</text>
+                      <line x1="38" y1="55.5" x2="342" y2="55.5" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+
+                      <text x="28" y="97">50</text>
+                      <line x1="38" y1="93" x2="342" y2="93" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+
+                      <text x="28" y="134.5">25</text>
+                      <line x1="38" y1="130.5" x2="342" y2="130.5" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+
+                      <text x="28" y="172">0</text>
+                      <line x1="38" y1="168" x2="342" y2="168" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                    </g>
+
+                    <!-- Área sutil sob a curva verde -->
+                    <path id="bmGreenAreaPath" d="M 52 96 C 89 96, 107 75, 144 75 C 181 75, 199 54, 236 54 C 273 54, 291 30, 328 30 L 328 168 L 52 168 Z" fill="url(#bmGreenArea)"/>
+
+                    <!-- Curva inferior: Estradiol (Dourado Luminoso #F6C85F) -->
+                    <path id="bmGoldPath" d="M 52 118.5 C 89 118.5, 107 96, 144 96 C 181 96, 199 106.5, 236 106.5 C 273 106.5, 291 70.5, 328 70.5" stroke="#F6C85F" stroke-width="2.3" stroke-linecap="round" filter="url(#glowGold)"/>
+
+                    <!-- Curva superior: Testosterona (Verde Esmeralda #22C55E) -->
+                    <path id="bmGreenPath" d="M 52 96 C 89 96, 107 75, 144 75 C 181 75, 199 54, 236 54 C 273 54, 291 30, 328 30" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" filter="url(#glowGreen)"/>
+
+                    <!-- Pontos marcadores nos vértices (Dourado) -->
+                    <g id="bmGoldDots" fill="#0F1116" stroke="#F6C85F" stroke-width="2.2">
+                      <circle cx="52" cy="118.5" r="3.8"/>
+                      <circle cx="144" cy="96" r="3.8"/>
+                      <circle cx="236" cy="106.5" r="3.8"/>
+                      <circle cx="328" cy="70.5" r="4.2" fill="#F6C85F"/>
+                    </g>
+
+                    <!-- Pontos marcadores nos vértices (Verde) -->
+                    <g id="bmGreenDots" fill="#0F1116" stroke="#22C55E" stroke-width="2.2">
+                      <circle cx="52" cy="96" r="3.8"/>
+                      <circle cx="144" cy="75" r="3.8"/>
+                      <circle cx="236" cy="54" r="3.8"/>
+                      <circle cx="328" cy="30" r="4.2" fill="#22C55E"/>
+                    </g>
+
+                    <!-- Eixo X na base -->
+                    <g id="bmXLabels" font-family="JetBrains Mono, monospace" font-size="10" fill="#94A3B8" text-anchor="middle">
+                      <text x="52" y="191">Sem 1</text>
+                      <text x="144" y="191">Sem 2</text>
+                      <text x="236" y="191">Sem 3</text>
+                      <text x="328" y="191">Sem 4</text>
+                    </g>
+                  </svg>
+                </div>
+
+                <!-- Legenda inferior centralizada -->
+                <div class="chart-legend">
+                  <span><i class="legend-dot legend-dot--green"></i>Testosterona (referência ilustrativa)</span>
+                  <span><i class="legend-dot legend-dot--gold"></i>Estradiol (referência ilustrativa)</span>
+                </div>
+              </div>
+
+              <!-- Coluna Direita: 5 Cards Empilhados de Biomarcadores -->
+              <div class="panel-markers-col">
+                <!-- 1. Perfil Lipídico -->
+                <div class="marker-item">
+                  <div class="marker-left">
+                    <div class="marker-icon" aria-hidden="true">
+                      <!-- Gota delineada em dourado com brilho interno -->
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F6C85F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2.5C12 2.5 6 9.8 6 14.5a6 6 0 0 0 12 0C18 9.8 12 2.5 12 2.5Z"/>
+                        <path d="M9.5 14.8a2.5 2.5 0 0 0 2.2 2.2" opacity="0.75"/>
+                      </svg>
+                    </div>
+                    <div class="marker-info">
+                      <strong>Perfil Lipídico</strong>
+                      <span>HDL • LDL • Triglicerídeos</span>
+                    </div>
+                  </div>
+                  <span class="marker-status marker-status--green">
+                    <i class="status-dot-sm" aria-hidden="true"></i>
+                    Indicadores metabólicos
+                  </span>
+                </div>
+
+                <!-- 2. Eixo Hormonal -->
+                <div class="marker-item">
+                  <div class="marker-left">
+                    <div class="marker-icon" aria-hidden="true">
+                      <!-- Estrutura molecular hexagonal delineada em dourado -->
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F6C85F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 4 17 7 17 13 12 16 7 13 7 7"/>
+                        <line x1="17" y1="7" x2="20.5" y2="5"/>
+                        <line x1="7" y1="13" x2="3.5" y2="15"/>
+                        <line x1="12" y1="16" x2="12" y2="20"/>
+                      </svg>
+                    </div>
+                    <div class="marker-info">
+                      <strong>Eixo Hormonal</strong>
+                      <span>LH • FSH • Estradiol</span>
+                    </div>
+                  </div>
+                  <span class="marker-status marker-status--gold">
+                    <i class="status-dot-sm" aria-hidden="true"></i>
+                    Avaliação hormonal
+                  </span>
+                </div>
+
+                <!-- 3. Enzimas Hepáticas -->
+                <div class="marker-item">
+                  <div class="marker-left">
+                    <div class="marker-icon" aria-hidden="true">
+                      <!-- Silhueta anatômica minimalista do fígado delineada em dourado -->
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F6C85F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3.5 10.5C3.5 7 6.8 5.5 11.5 5.5c4.5 0 9 1.6 9 4.5 0 2.5-2.3 3.7-5 4.2-2.2.4-3.7 1.3-5.2 3-1.4 1.5-3.3 1.8-4.8.8-1.4-1-2-3.5-2-7.5Z"/>
+                        <path d="M12.5 5.6c-.4 2.8-.6 5.4-.3 8.5" opacity="0.7"/>
+                      </svg>
+                    </div>
+                    <div class="marker-info">
+                      <strong>Enzimas Hepáticas</strong>
+                      <span>TGO • TGP • Gama-GT</span>
+                    </div>
+                  </div>
+                  <span class="marker-status marker-status--green">
+                    <i class="status-dot-sm" aria-hidden="true"></i>
+                    Função hepática
+                  </span>
+                </div>
+
+                <!-- 4. Hemograma -->
+                <div class="marker-item">
+                  <div class="marker-left">
+                    <div class="marker-icon" aria-hidden="true">
+                      <!-- Gota hematológica delineada em dourado -->
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F6C85F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2.5C12 2.5 6 9.8 6 14.5a6 6 0 0 0 12 0C18 9.8 12 2.5 12 2.5Z"/>
+                        <path d="M12 11.5v5"/>
+                        <path d="M9.5 14h5"/>
+                      </svg>
+                    </div>
+                    <div class="marker-info">
+                      <strong>Hemograma</strong>
+                      <span>Hematócrito • Hemoglobina • Série vermelha</span>
+                    </div>
+                  </div>
+                  <span class="marker-status marker-status--red">
+                    <i class="status-dot-sm" aria-hidden="true"></i>
+                    Parâmetros hematológicos
+                  </span>
+                </div>
+
+                <!-- 5. Marcadores Renais -->
+                <div class="marker-item">
+                  <div class="marker-left">
+                    <div class="marker-icon" aria-hidden="true">
+                      <!-- Silhueta anatômica minimalista dos rins delineada em dourado -->
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F6C85F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7.5 6C4.8 6 3.2 8.6 3.2 12s1.6 6 4.3 6c1.5 0 2.5-1.1 2.5-2.7 0-1.1-.7-1.9-.7-3.3s.7-2.2.7-3.3C10 7.1 9 6 7.5 6Z"/>
+                        <path d="M16.5 6c2.7 0 4.3 2.6 4.3 6s-1.6 6-4.3 6c-1.5 0-2.5-1.1-2.5-2.7 0-1.1.7-1.9.7-3.3s-.7-2.2-.7-3.3C14 7.1 15 6 16.5 6Z"/>
+                      </svg>
+                    </div>
+                    <div class="marker-info">
+                      <strong>Marcadores Renais</strong>
+                      <span>Creatinina • Ureia • TFG</span>
+                    </div>
+                  </div>
+                  <span class="marker-status marker-status--slate">
+                    <i class="status-dot-sm" aria-hidden="true"></i>
+                    Função renal
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-cta-wrap">
+          <a href="#planos" class="btn btn-primary btn-lg">
+            <span>QUERO BLINDAR MINHAS DECISÕES AGORA — R$ 10,90</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/>
+              <path d="m12 5 7 7-7 7"/>
+            </svg>
+          </a>
+          <div class="hero-trust-row">
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              Acesso imediato no e-mail
+            </span>
+            <span class="dot-sep" aria-hidden="true">•</span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Pix ou Cartão
+            </span>
+            <span class="dot-sep" aria-hidden="true">•</span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Garantia de 7 dias
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DORES SECTION -->
+    <section class="section section--alt" id="dores">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">DIAGNÓSTICO DE RISCO</span>
+          <h2 class="section-title">Por que a maioria erra antes mesmo de começar?</h2>
+          <p class="section-subtitle">
+            Se você se identifica com pelo menos um destes cenários, tomar decisões sem um mapa técnico coloca seu corpo em risco desnecessário:
+          </p>
+        </div>
+
+        <div class="cards-flex-centered">
+          <article class="card pain-card" data-reveal>
+            <div class="icon-circle icon-circle--crimson" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect width="15" height="14" x="1" y="5" rx="2" ry="2"/></svg>
+            </div>
+            <p class="card-text">
+              Você assiste a dezenas de vídeos, mas cada influenciador fala uma coisa diferente e você continua sem saber no que acreditar.
+            </p>
+          </article>
+
+          <article class="card pain-card" data-reveal>
+            <div class="icon-circle icon-circle--crimson" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+            </div>
+            <p class="card-text">
+              Você tem medo de travar seu eixo hormonal ou desenvolver colaterais silenciosos que só aparecem quando o estrago já está feito.
+            </p>
+          </article>
+
+          <article class="card pain-card" data-reveal>
+            <div class="icon-circle icon-circle--crimson" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4c0-1.1.9-2 2-2h8a2 2 0 0 1 2 2v5Z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>
+            </div>
+            <p class="card-text">
+              Você recebe dicas prontas na academia, mas percebe que ninguém sabe explicar o porquê das doses, das combinações ou dos riscos envolvidos.
+            </p>
+          </article>
+
+          <article class="card pain-card" data-reveal>
+            <div class="icon-circle icon-circle--crimson" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="M8 13h2"/><path d="M8 17h2"/><path d="M14 13h2"/><path d="M14 17h2"/></svg>
+            </div>
+            <p class="card-text">
+              Você não faz ideia de quais exames pedir para acompanhar fígado, perfil lipídico, hormônios e saúde cardiovascular com seriedade.
+            </p>
+          </article>
+
+          <article class="card pain-card" data-reveal>
+            <div class="icon-circle icon-circle--crimson" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+            </div>
+            <p class="card-text">
+              Você quer evoluir o físico com inteligência, mas se recusa a usar o próprio corpo como cobaia de "achismos" de fórum.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. O QUE VOCÊ VAI DOMINAR NA PRÁTICA (4 PILARES) -->
+    <section class="section" id="pilares">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">METODOLOGIA APLICADA</span>
+          <h2 class="section-title">O Que Você Vai Dominar na Prática</h2>
+          <p class="section-subtitle">
+            Quatro pilares objetivos de leitura laboratorial e tomada de decisão racional baseados em ciência de dados:
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card pillar-card" data-reveal>
+            <div class="icon-circle icon-circle--gold" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <h3 class="card-title">Leitura de Tendências</h3>
+            <p class="card-text">Acompanhe a evolução dos seus biomarcadores ao longo do tempo e identifique desvios precocemente.</p>
+          </article>
+
+          <article class="card pillar-card" data-reveal>
+            <div class="icon-circle icon-circle--gold" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 class="card-title">Proteção Hormonal</h3>
+            <p class="card-text">Estruture o raciocínio de preservação do eixo endócrino e redução de danos com base técnica.</p>
+          </article>
+
+          <article class="card pillar-card" data-reveal>
+            <div class="icon-circle icon-circle--gold" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>
+            </div>
+            <h3 class="card-title">Checklist de Segurança</h3>
+            <p class="card-text">Confira critérios laboratoriais objetivos antes de dar qualquer passo ou validar decisões.</p>
+          </article>
+
+          <article class="card pillar-card" data-reveal>
+            <div class="icon-circle icon-circle--gold" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </div>
+            <h3 class="card-title">Análise Racional</h3>
+            <p class="card-text">Separe evidência laboratorial de opiniões soltas para conversar com clareza com profissionais.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. O QUE VOCÊ VAI RECEBER (8 MÓDULOS) -->
+    <section class="section section--alt" id="modulos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">O QUE VOCÊ VAI RECEBER</span>
+          <h2 class="section-title">Estrutura Completa do Manual</h2>
+          <p class="section-subtitle">
+            O Manual de Blindagem Hormonal reúne tudo o que você precisa dominar em 8 módulos diretos e escaneáveis:
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card module-card" data-reveal>
+            <span class="module-pill">MÓDULO 01</span>
+            <h3 class="card-title">Fundamentos dos EAAs</h3>
+            <p class="card-text">
+              Conheça os conceitos e características das principais substâncias abordadas no guia.
+            </p>
+          </article>
+
+          <article class="card module-card" data-reveal>
+            <span class="module-pill">MÓDULO 02</span>
+            <h3 class="card-title">Catálogo das 13 Substâncias Mais Usadas</h3>
+            <p class="card-text">
+              Raio-X completo com perfil de ação, dosagens usuais, meia-vida e particularidades de cada composto.
+            </p>
+          </article>
+
+          <article class="card module-card" data-reveal>
+            <span class="module-pill">MÓDULO 03</span>
+            <h3 class="card-title">SARMs e GH na Prática</h3>
+            <p class="card-text">
+              Como realmente funcionam, o que é mito de marketing, potenciais benefícios e os riscos ocultos de cada um.
+            </p>
+          </article>
+
+          <article class="card module-card" data-reveal>
+            <span class="module-pill">MÓDULO 04</span>
+            <h3 class="card-title">Ciclos, TPC e Blast &amp; Cruise</h3>
+            <p class="card-text">
+              A lógica por trás das estratégias mais comentadas, protocolos de recuperação de eixo e boas práticas.
+            </p>
+          </article>
+
+          <article class="card module-card" data-reveal>
+            <span class="module-pill">MÓDULO 05</span>
+            <h3 class="card-title">Mapa Completo de Riscos</h3>
+            <p class="card-text">
+              Os principais efeitos colaterais, sinais de alerta do organismo e como minimizar danos antes que se agravem.
+            </p>
+          </article>
+
+          <article class="card module-card" data-reveal>
+            <span class="module-pill">MÓDULO 06</span>
+            <h3 class="card-title">Módulo Especial Para Mulheres</h3>
+            <p class="card-text">
+              Fisiologia feminina, compostos com maior potencial de masculinização e cuidados indispensáveis para a saúde da mulher.
+            </p>
+          </article>
+
+          <article class="card module-card" data-reveal>
+            <span class="module-pill">MÓDULO 07</span>
+            <h3 class="card-title">Exames e Monitoramento Clínico</h3>
+            <p class="card-text">
+              Quais marcadores acompanhar antes, durante e depois para ter controle real sobre sua saúde.
+            </p>
+          </article>
+
+          <article class="card module-card" data-reveal>
+            <span class="module-pill">MÓDULO 08</span>
+            <h3 class="card-title">Protocolo de Decisão Consciente</h3>
+            <p class="card-text">
+              O fechamento prático para organizar suas ideias e conversar com profissionais com total clareza.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PARA QUEM É -->
+    <section class="section" id="para-quem">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">PERFIL DE LEITOR</span>
+          <h2 class="section-title">Para Quem Este Manual Foi Construído</h2>
+        </div>
+
+        <div class="grid-4">
+          <article class="card audience-card" data-reveal>
+            <div class="icon-circle icon-circle--gold" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            </div>
+            <h3 class="card-title">Iniciantes e Curiosos</h3>
+            <p class="card-text">Que estão pesquisando sobre o assunto e querem informação limpa antes de cometer erros de principiante.</p>
+          </article>
+
+          <article class="card audience-card" data-reveal>
+            <div class="icon-circle icon-circle--gold" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h.01"/><path d="M7 20v-4"/><path d="M12 20v-8"/><path d="M17 20V8"/><path d="M22 4v16"/></svg>
+            </div>
+            <h3 class="card-title">Intermediários e Avançados</h3>
+            <p class="card-text">Que já treinam sério e querem aprofundar o conhecimento técnico sobre compostos, exames e recuperação.</p>
+          </article>
+
+          <article class="card audience-card" data-reveal>
+            <div class="icon-circle icon-circle--gold" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a5 5 0 0 0-5 5c0 2.76 2.24 5 5 5s5-2.24 5-5a5 5 0 0 0-5-5Z"/><path d="M12 12v10"/><path d="M9 18h6"/></svg>
+            </div>
+            <h3 class="card-title">Mulheres Praticantes</h3>
+            <p class="card-text">Que buscam entender as particularidades do organismo feminino e fugir de protocolos genéricos feitos para homens.</p>
+          </article>
+
+          <article class="card audience-card" data-reveal>
+            <div class="icon-circle icon-circle--gold" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3 class="card-title">Pessoas Ocupadas</h3>
+            <p class="card-text">Que não têm tempo para garimpar dezenas de artigos científicos e querem tudo mastigado em linguagem direta.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROVAS SOCIAIS -->
+    <section class="section section--alt" id="depoimentos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">VALIDAÇÃO REAL</span>
+          <h2 class="section-title">Mais de 2.400 praticantes já garantiram acesso ao material</h2>
+          <p class="section-subtitle">
+            e transformaram a forma como encaram a própria evolução:
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card testimonial-card" data-reveal>
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>
+              "Eu achava que sabia o básico por ver vídeo no YouTube, mas quando li o Mapa de Riscos e a parte de exames vi o quanto eu estava no escuro. Valeu 10x o valor."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">LM</div>
+              <div>
+                <strong>Lucas M.</strong>
+                <span>28 anos • Leitor Verificado</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card testimonial-card" data-reveal>
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>
+              "O módulo feminino abriu meus olhos. Quase entrei numa furada por indicação de conhecido da academia. Leitura obrigatória."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">CR</div>
+              <div>
+                <strong>Camila R.</strong>
+                <span>31 anos • Leitora Verificada</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card testimonial-card" data-reveal>
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>
+              "Direto ao ponto, sem enrolação acadêmica e sem papo de guru. É o manual que fica salvo no celular para consultar sempre."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">RT</div>
+              <div>
+                <strong>Rafael T.</strong>
+                <span>34 anos • Leitor Verificado</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. BÔNUS EXCLUSIVOS (COM ANCORAGEM INDIVIDUAL + SOMA EXATA + GRÁTIS HOJE) -->
+    <section class="section" id="bonus">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">BÔNUS EXCLUSIVOS (HOJE)</span>
+          <h2 class="section-title">Materiais Extras no Plano Completo</h2>
+          <p class="section-subtitle">
+            Aprofunde seu controle e blindagem clínica com os 3 bônus inclusos gratuitamente no Plano Completo:
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card bonus-card" data-reveal>
+            <span class="bonus-badge">BÔNUS 01</span>
+            <h3 class="card-title">Guia de Exames &amp; Marcadores Essenciais</h3>
+            <div class="bonus-anchor-row">
+              <span class="bonus-old-price">Valor avulso: <s>R$ 47,00</s></span>
+              <span class="bonus-free-tag">GRÁTIS HOJE</span>
+            </div>
+            <div class="bonus-block">
+              <span class="bonus-label">Benefício</span>
+              <p>Saiba exatamente quais parâmetros laboratoriais observar para monitorar sua saúde de ponta a ponta.</p>
+            </div>
+            <div class="bonus-block bonus-block--divider">
+              <span class="bonus-label">Por que existe</span>
+              <p>Porque não adianta entender as substâncias se você não souber ler os sinais que o seu sangue mostra.</p>
+            </div>
+          </article>
+
+          <article class="card bonus-card" data-reveal>
+            <span class="bonus-badge">BÔNUS 02</span>
+            <h3 class="card-title">Módulo de Atenção Feminina</h3>
+            <div class="bonus-anchor-row">
+              <span class="bonus-old-price">Valor avulso: <s>R$ 37,00</s></span>
+              <span class="bonus-free-tag">GRÁTIS HOJE</span>
+            </div>
+            <div class="bonus-block">
+              <span class="bonus-label">Benefício</span>
+              <p>Diretrizes específicas para o público feminino evitar colaterais estéticos e hormonais irreversíveis.</p>
+            </div>
+            <div class="bonus-block bonus-block--divider">
+              <span class="bonus-label">Por que existe</span>
+              <p>Porque o corpo feminino responde de forma totalmente diferente e exige critérios próprios de segurança.</p>
+            </div>
+          </article>
+
+          <article class="card bonus-card" data-reveal>
+            <span class="bonus-badge">BÔNUS 03</span>
+            <h3 class="card-title">Checklist Pré-Decisão Blindada</h3>
+            <div class="bonus-anchor-row">
+              <span class="bonus-old-price">Valor avulso: <s>R$ 29,00</s></span>
+              <span class="bonus-free-tag">GRÁTIS HOJE</span>
+            </div>
+            <div class="bonus-block">
+              <span class="bonus-label">Benefício</span>
+              <p>Um resumo rápido de verificação para revisar antes de dar qualquer passo.</p>
+            </div>
+            <div class="bonus-block bonus-block--divider">
+              <span class="bonus-label">Por que existe</span>
+              <p>Para garantir que você nunca tome uma decisão por impulso sem checar os pontos críticos de segurança.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Bloco de Resumo Matemático dos Bônus -->
+        <div class="card bonus-summary-box" data-reveal>
+          <p class="bonus-summary-calc">
+            R$ 47,00 + R$ 37,00 + R$ 29,00 =
+          </p>
+          <div class="bonus-summary-total">
+            <span class="bonus-total-strike">Total em Bônus: <s>R$ 113,00</s></span>
+            <span class="bonus-total-free">GRÁTIS HOJE NO PLANO COMPLETO</span>
+          </div>
+          <p class="bonus-summary-note">
+            Ao garantir o Plano Completo hoje, você leva R$ 113,00 em bônus sem pagar nada a mais por eles.
+          </p>
+          <a href="#planos" class="btn btn-primary btn-sm">
+            Garantir Plano Completo com Todos os Bônus &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PLANOS -->
+    <section class="section section--alt" id="planos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ESCOLHA SEU ACESSO</span>
+          <h2 class="section-title">Invista Menos Que Um Lanche Para Proteger Sua Saúde</h2>
+          <p class="section-subtitle">
+            Selecione o plano ideal abaixo e receba o acesso imediato no seu e-mail.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- PLANO BÁSICO -->
+          <article class="card plan-card" data-reveal>
+            <div class="plan-head">
+              <h3 class="plan-tier">Plano Básico</h3>
+              <p class="plan-tagline">Acesso direto ao manual principal</p>
+            </div>
+
+            <div class="plan-price-wrap">
+              <div class="plan-price">
+                <span class="currency">R$</span>
+                <span class="amount">10,90</span>
+              </div>
+              <span class="plan-payment-note">Pagamento único • Acesso imediato</span>
+            </div>
+
+            <ul class="plan-features">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Acesso ao Manual Digital Completo (8 Módulos)</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Leitura imediata no celular ou computador</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Garantia incondicional de 7 dias</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn btn-outline btn-block" id="btnPlanoBasico">
+              QUERO O PLANO BÁSICO — R$ 10,90
+            </button>
+          </article>
+
+          <!-- PLANO COMPLETO -->
+          <article class="card plan-card plan-card--featured" data-reveal>
+            <div class="popular-ribbon">MAIS ESCOLHIDO</div>
+            <div class="plan-head">
+              <h3 class="plan-tier">Plano Completo</h3>
+              <p class="plan-tagline">Manual completo + R$ 113,00 em bônus grátis hoje</p>
+            </div>
+
+            <div class="plan-price-wrap">
+              <div class="plan-anchor">
+                De <s>R$ 97,00</s> por apenas:
+              </div>
+              <div class="plan-price plan-price--featured">
+                <span class="currency">R$</span>
+                <span class="amount">25,90</span>
+              </div>
+              <span class="plan-payment-note">Pagamento único • Acesso Vitalício</span>
+            </div>
+
+            <ul class="plan-features">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Manual Digital Completo (8 Módulos)</strong></span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Bônus 1:</strong> Guia de Exames &amp; Marcadores Essenciais <span class="inline-free">(Grátis)</span></span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Bônus 2:</strong> Módulo de Atenção Feminina <span class="inline-free">(Grátis)</span></span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Bônus 3:</strong> Checklist Pré-Decisão Blindada <span class="inline-free">(Grátis)</span></span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Materiais extras + Atualizações futuras gratuitas</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Garantia incondicional de 7 dias</span>
+              </li>
+            </ul>
+
+            <a href="#checkout-completo" class="btn btn-primary btn-lg btn-block" id="btnPlanoCompleto">
+              QUERO O PLANO COMPLETO — R$ 25,90
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FAQ -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <div class="section-header">
+          <span class="section-kicker">PERGUNTAS FREQUENTES</span>
+          <h2 class="section-title">Tire Suas Dúvidas Antes de Garantir</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Esse manual incentiva ou prescreve o uso de substâncias?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Não. O material tem caráter estritamente educativo e informativo, focado em redução de danos, ciência e tomada de decisão consciente.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Sou totalmente iniciante, vou conseguir entender?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Sim. Toda a parte técnica foi traduzida para uma linguagem direta, clara e sem termos médicos desnecessários.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Como recebo o acesso após o pagamento?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Imediatamente após a confirmação (via Pix ou Cartão), você recebe o link de acesso no seu e-mail para ler no celular, tablet ou computador.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>O conteúdo serve para mulheres?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Sim. Além de todo o embasamento geral, há um módulo dedicado exclusivamente às particularidades e cuidados do organismo feminino.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Por que o valor é tão acessível?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Para que o custo nunca seja uma desculpa para alguém colocar a própria saúde em risco por falta de informação básica.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>O acesso expira?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>No Plano Completo seu acesso é vitalício, incluindo todas as atualizações futuras do material.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. RODAPÉ PROFISSIONAL E LIMPO -->
+  <footer class="site-footer">
+    <div class="container container--narrow footer-inner">
+      <div class="footer-brand">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          <path d="m9 12 2 2 4-4"/>
+        </svg>
+        <span>Manual de Blindagem Hormonal</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Links institucionais">
+        <button type="button" class="footer-link js-legal-trigger" data-legal="termos">Termos de Uso</button>
+        <span aria-hidden="true">•</span>
+        <button type="button" class="footer-link js-legal-trigger" data-legal="privacidade">Políticas de Privacidade</button>
+        <span aria-hidden="true">•</span>
+        <button type="button" class="footer-link js-legal-trigger" data-legal="suporte">Contato / Suporte</button>
+      </nav>
+
+      <p class="footer-copyright">
+        &copy; 2026 Manual de Blindagem Hormonal. Todos os direitos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile CTA -->
+  <div class="mobile-sticky-cta" id="mobileStickyCta" aria-hidden="true">
+    <div class="mobile-sticky-info">
+      <strong>Manual de Blindagem Hormonal</strong>
+      <span>A partir de R$ 10,90</span>
+    </div>
+    <a href="#planos" class="btn btn-primary btn-sm">Garantir Acesso</a>
+  </div>
+
+  <!-- Pop-up Obrigatório de Upsell / Recall de Desconto (Plano Básico -> Plano Completo por R$ 20,90) -->
+  <div class="modal-backdrop" id="upsellModal" hidden role="dialog" aria-modal="true" aria-labelledby="upsellTitle">
+    <div class="modal-card modal-card--upsell">
+      <button type="button" class="modal-close" id="upsellCloseBtn" aria-label="Fechar janela">&times;</button>
+
+      <span class="upsell-badge">CONDIÇÃO ÚNICA DE UPGRADE</span>
+      <h3 id="upsellTitle">Espere! Leve o Plano Completo com Desconto Exclusivo</h3>
+      <p class="modal-subtitle">
+        Antes de ir para o Plano Básico, você acaba de liberar uma condição especial para levar o Manual Completo + R$ 113,00 em Bônus pagando muito menos:
+      </p>
+
+      <div class="upsell-offer-box">
+        <div class="upsell-price-row">
+          <span class="upsell-old-price">De <s>R$ 25,90</s></span>
+          <span class="upsell-new-price">Por apenas <strong>R$ 20,90</strong></span>
+        </div>
+        <ul class="upsell-list">
+          <li>✓ Manual Principal Completo (8 Módulos)</li>
+          <li>✓ Bônus 1: Guia de Exames &amp; Marcadores Essenciais (<s>R$ 47,00</s> Grátis)</li>
+          <li>✓ Bônus 2: Módulo de Atenção Feminina (<s>R$ 37,00</s> Grátis)</li>
+          <li>✓ Bônus 3: Checklist Pré-Decisão Blindada (<s>R$ 29,00</s> Grátis)</li>
+          <li>✓ Materiais Extras + Acesso Vitalício</li>
+        </ul>
+      </div>
+
+      <div class="upsell-actions">
+        <a href="#checkout-completo-desconto" class="btn btn-primary btn-lg btn-block" id="upsellAcceptLink">
+          SIM! Quero o Plano Completo por R$ 20,90
+        </a>
+        <a href="#checkout-basico" class="upsell-decline-link" id="upsellDeclineLink">
+          Não, obrigado. Quero continuar apenas com o Plano Básico por R$ 10,90
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Institucional (Termos / Privacidade / Suporte) -->
+  <div class="modal-backdrop" id="legalModal" hidden role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="legalCloseBtn" aria-label="Fechar janela">&times;</button>
+      <h3 id="legalModalTitle">Informações Institucionais</h3>
+      <div class="legal-modal-body" id="legalModalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
