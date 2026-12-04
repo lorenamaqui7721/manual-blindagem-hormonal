@@ -445,17 +445,15 @@ main,
 .hero-mockup-img {
   width: 100%;
   height: auto;
-  border-radius: 16px;
-  mix-blend-mode: lighten;
-  -webkit-mask-image: radial-gradient(ellipse 94% 92% at 50% 50%, #000 78%, transparent 100%);
-  mask-image: radial-gradient(ellipse 94% 92% at 50% 50%, #000 78%, transparent 100%);
-  filter: drop-shadow(0 24px 44px rgba(0, 0, 0, 0.78));
+  display: block;
+  background: transparent;
+  filter: drop-shadow(0 20px 38px rgba(0, 0, 0, 0.8));
   transition: transform 0.25s ease, filter 0.25s ease;
 }
 
 .hero-mockup-showcase:hover .hero-mockup-img {
   transform: translateY(-4px);
-  filter: drop-shadow(0 28px 52px rgba(0, 0, 0, 0.88));
+  filter: drop-shadow(0 26px 46px rgba(0, 0, 0, 0.88));
 }
 
 /* Sections & Typography (Compactadas) */
