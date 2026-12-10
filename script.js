@@ -37,14 +37,30 @@ const LEGAL_CONTENT = {
 };
 
 document.addEventListener('DOMContentLoaded', () => {
+  syncScarcityBarOffset();
   initAmbientFrame();
   initBrasiliaCountdown();
   initFaqAccordion();
   initScrollReveal();
-  initMobileStickyCta();
   initUpsellRecallModal();
   initLegalModal();
 });
+
+/**
+ * Mantém o padding-top do body sincronizado com a altura exata da barra fixa do topo,
+ * evitando que cubra a Hero em telas Android/iOS de 360px-430px.
+ */
+function syncScarcityBarOffset() {
+  const bar = document.querySelector('.scarcity-bar');
+  if (!bar) return;
+
+  const applyOffset = () => {
+    document.body.style.paddingTop = `${bar.offsetHeight}px`;
+  };
+
+  applyOffset();
+  window.addEventListener('resize', applyOffset, { passive: true });
+}
 
 /**
  * Cronômetro regressivo de 24h sincronizado com o horário oficial de Brasília (America/Sao_Paulo - UTC-3),
@@ -139,26 +155,6 @@ function initScrollReveal() {
   );
 
   revealElements.forEach((el) => observer.observe(el));
-}
-
-function initMobileStickyCta() {
-  const stickyBar = document.getElementById('mobileStickyCta');
-  const heroSection = document.getElementById('hero');
-  const pricingSection = document.getElementById('planos');
-  if (!stickyBar || !heroSection || !pricingSection) return;
-
-  const updateVisibility = () => {
-    const heroBottom = heroSection.getBoundingClientRect().bottom;
-    const pricingRect = pricingSection.getBoundingClientRect();
-    const isPricingVisible = pricingRect.top < window.innerHeight && pricingRect.bottom > 0;
-
-    const shouldShow = heroBottom < 120 && !isPricingVisible;
-    stickyBar.classList.toggle('is-visible', shouldShow);
-    stickyBar.setAttribute('aria-hidden', String(!shouldShow));
-  };
-
-  window.addEventListener('scroll', updateVisibility, { passive: true });
-  updateVisibility();
 }
 
 /**
