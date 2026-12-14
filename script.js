@@ -173,14 +173,14 @@ function initPreviewCarousel() {
   const getOffsetForIndex = (targetIdx) => {
     const slide = allSlides[targetIdx];
     if (!slide) return 0;
-    if (window.innerWidth <= 768) {
-      return slide.offsetLeft - (viewport.clientWidth - slide.offsetWidth) / 2;
-    }
-    return slide.offsetLeft;
+    return slide.offsetLeft - (viewport.clientWidth - slide.offsetWidth) / 2;
   };
 
   const updateDots = () => {
     const logical = ((index - cloneCount) % realCount + realCount) % realCount;
+    allSlides.forEach((slide, i) => {
+      slide.classList.toggle('is-active', i === index);
+    });
     dots.forEach((dot, i) => {
       const active = i === logical;
       dot.classList.toggle('is-active', active);
@@ -232,8 +232,6 @@ function initPreviewCarousel() {
     normalizeIndexIfCloned();
   });
 
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
   const stopAutoplay = () => {
     if (autoplayId !== null) {
       window.clearInterval(autoplayId);
@@ -242,11 +240,11 @@ function initPreviewCarousel() {
   };
 
   const startAutoplay = () => {
-    if (prefersReducedMotion || isPaused || isDragging || document.hidden) return;
+    if (isPaused || isDragging || document.hidden) return;
     stopAutoplay();
     autoplayId = window.setInterval(() => {
       nextSlide();
-    }, 2800);
+    }, 2500);
   };
 
   const restartAutoplay = () => {
@@ -354,6 +352,14 @@ function initPreviewCarousel() {
 
   window.addEventListener(
     'resize',
+    () => {
+      renderPosition(false);
+    },
+    { passive: true }
+  );
+
+  window.addEventListener(
+    'load',
     () => {
       renderPosition(false);
     },

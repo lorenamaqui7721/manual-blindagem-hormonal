@@ -45,8 +45,8 @@
 
   --shadow-card: 0 12px 30px rgba(0, 0, 0, 0.45);
   --shadow-hover: 0 22px 46px rgba(0, 0, 0, 0.68);
-  --shadow-cta: 0 10px 28px rgba(16, 185, 129, 0.28);
-  --shadow-cta-hover: 0 16px 36px rgba(5, 150, 105, 0.44);
+  --shadow-cta: 0 10px 28px rgba(16, 185, 129, 0.35);
+  --shadow-cta-hover: 0 16px 36px rgba(5, 150, 105, 0.48);
 }
 
 *,
@@ -266,13 +266,23 @@ main,
 }
 
 .btn-lg {
-  padding: 1.1rem 2rem;
-  font-size: 1.05rem;
+  width: 100%;
+  max-width: 440px;
+  min-height: 60px;
+  padding: 18px 32px;
+  font-size: 1.03rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
 }
 
 .btn-block {
   width: 100%;
-  padding: 1rem 1.35rem;
+  max-width: 440px;
+  min-height: 60px;
+  padding: 18px 32px;
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
 }
 
 .btn-primary {
@@ -810,12 +820,12 @@ main,
   display: flex;
   align-items: stretch;
   gap: 16px;
-  transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.5s ease-in-out;
   will-change: transform;
 }
 
 .preview-slide {
-  flex: 0 0 calc((100% - 32px) / 3);
+  flex: 0 0 min(600px, 100%);
   border-radius: 12px;
   background-color: #0f1116;
   border: 1px solid rgba(246, 200, 95, 0.25);
@@ -823,15 +833,24 @@ main,
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: border-color 0.25s ease;
+  opacity: 0.52;
+  transform: scale(0.95);
+  transition: border-color 0.3s ease, opacity 0.4s ease, transform 0.4s ease;
+}
+
+.preview-slide.is-active {
+  opacity: 1;
+  transform: scale(1);
+  border-color: rgba(246, 200, 95, 0.48);
 }
 
 .preview-slide:hover {
-  border-color: rgba(246, 200, 95, 0.55);
+  border-color: rgba(246, 200, 95, 0.6);
 }
 
 .preview-slide-media {
   width: 100%;
+  padding: 0;
   aspect-ratio: 4 / 3;
   background-color: #0b0d12;
   overflow: hidden;
@@ -847,11 +866,11 @@ main,
 
 .preview-slide-caption {
   margin: 0;
-  padding: 10px 14px;
+  padding: 9px 12px;
   font-family: var(--font-display);
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-weight: 600;
-  line-height: 1.3;
+  line-height: 1.25;
   color: var(--text-cream);
   text-align: center;
   background-color: #0f1116;
@@ -1676,7 +1695,8 @@ main,
   }
 
   .preview-slide {
-    flex: 0 0 88%;
+    flex: 0 0 88vw;
+    max-width: 440px;
   }
 
   .preview-arrow {
@@ -1721,17 +1741,20 @@ main,
   /* Padronização e centralização de todos os botões CTA no mobile */
   .btn {
     width: 100%;
-    max-width: 360px;
-    min-height: 52px;
+    max-width: 380px;
+    min-height: 58px;
     margin-inline: auto;
-    padding: 0.85rem 1.15rem;
-    font-size: 0.94rem;
-    line-height: 1.3;
+    padding: 16px 22px;
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    line-height: 1.28;
     white-space: normal;
   }
 
-  .btn-block {
-    max-width: 360px;
+  .btn-block,
+  .btn-lg {
+    max-width: 380px;
   }
 
   .footer-link {
