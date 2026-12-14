@@ -40,6 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
   syncScarcityBarOffset();
   initAmbientFrame();
   initBrasiliaCountdown();
+  initPreviewCarousel();
   initFaqAccordion();
   initScrollReveal();
   initUpsellRecallModal();
@@ -105,6 +106,262 @@ function initBrasiliaCountdown() {
 
   renderTimer();
   setInterval(renderTimer, 1000);
+}
+
+/**
+ * Carrossel horizontal de Preview do Material por Dentro:
+ * 3 slides no desktop, 1 slide centralizado com preview das bordas no mobile,
+ * loop infinito, autoplay rápido (2.8s), pausa no hover/touch e swipe fluido.
+ */
+function initPreviewCarousel() {
+  const carousel = document.getElementById('previewCarousel');
+  const viewport = document.getElementById('previewViewport');
+  const track = document.getElementById('previewTrack');
+  const prevBtn = document.getElementById('previewPrevBtn');
+  const nextBtn = document.getElementById('previewNextBtn');
+  const dotsContainer = document.getElementById('previewDots');
+
+  if (!carousel || !viewport || !track || !dotsContainer) return;
+
+  const originalSlides = Array.from(track.children);
+  const realCount = originalSlides.length;
+  if (realCount === 0) return;
+
+  const cloneCount = Math.min(3, realCount);
+
+  // Clones no fim para loop infinito contínuo à direita
+  for (let i = 0; i < cloneCount; i += 1) {
+    const clone = originalSlides[i].cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    track.appendChild(clone);
+  }
+
+  // Clones no início para loop infinito contínuo à esquerda
+  for (let i = realCount - cloneCount; i < realCount; i += 1) {
+    const clone = originalSlides[i].cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    track.insertBefore(clone, track.firstChild);
+  }
+
+  const allSlides = Array.from(track.children);
+  let index = cloneCount;
+  let currentOffset = 0;
+  let autoplayId = null;
+  let isPaused = false;
+  let isDragging = false;
+  let startX = 0;
+  let startY = 0;
+  let dragDeltaX = 0;
+  let lockHorizontal = false;
+
+  // Paginação (dots)
+  const dots = [];
+  for (let i = 0; i < realCount; i += 1) {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.className = 'preview-dot';
+    dot.setAttribute('role', 'tab');
+    dot.setAttribute('aria-label', `Ir para preview ${i + 1}`);
+    dot.addEventListener('click', () => {
+      goTo(cloneCount + i);
+      restartAutoplay();
+    });
+    dotsContainer.appendChild(dot);
+    dots.push(dot);
+  }
+
+  const getOffsetForIndex = (targetIdx) => {
+    const slide = allSlides[targetIdx];
+    if (!slide) return 0;
+    if (window.innerWidth <= 768) {
+      return slide.offsetLeft - (viewport.clientWidth - slide.offsetWidth) / 2;
+    }
+    return slide.offsetLeft;
+  };
+
+  const updateDots = () => {
+    const logical = ((index - cloneCount) % realCount + realCount) % realCount;
+    dots.forEach((dot, i) => {
+      const active = i === logical;
+      dot.classList.toggle('is-active', active);
+      dot.setAttribute('aria-selected', String(active));
+    });
+  };
+
+  const renderPosition = (animate = true, extraPx = 0) => {
+    currentOffset = getOffsetForIndex(index);
+    track.style.transition = animate ? '' : 'none';
+    track.style.transform = `translate3d(${-(currentOffset - extraPx)}px, 0, 0)`;
+    if (!animate) {
+      // Garante aplicação imediata sem transição antes da próxima interação
+      void track.offsetHeight;
+    }
+    updateDots();
+  };
+
+  const normalizeIndexIfCloned = () => {
+    if (index >= cloneCount + realCount) {
+      index -= realCount;
+      renderPosition(false);
+    } else if (index < cloneCount) {
+      index += realCount;
+      renderPosition(false);
+    }
+  };
+
+  const goTo = (nextIndex) => {
+    let target = nextIndex;
+    if (target > cloneCount + realCount) {
+      index -= realCount;
+      renderPosition(false);
+      target = index + 1;
+    } else if (target < 0) {
+      index += realCount;
+      renderPosition(false);
+      target = index - 1;
+    }
+    index = target;
+    renderPosition(true);
+  };
+
+  const nextSlide = () => goTo(index + 1);
+  const prevSlide = () => goTo(index - 1);
+
+  track.addEventListener('transitionend', (event) => {
+    if (event.target !== track || event.propertyName !== 'transform') return;
+    normalizeIndexIfCloned();
+  });
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const stopAutoplay = () => {
+    if (autoplayId !== null) {
+      window.clearInterval(autoplayId);
+      autoplayId = null;
+    }
+  };
+
+  const startAutoplay = () => {
+    if (prefersReducedMotion || isPaused || isDragging || document.hidden) return;
+    stopAutoplay();
+    autoplayId = window.setInterval(() => {
+      nextSlide();
+    }, 2800);
+  };
+
+  const restartAutoplay = () => {
+    stopAutoplay();
+    startAutoplay();
+  };
+
+  prevBtn?.addEventListener('click', () => {
+    prevSlide();
+    restartAutoplay();
+  });
+
+  nextBtn?.addEventListener('click', () => {
+    nextSlide();
+    restartAutoplay();
+  });
+
+  carousel.addEventListener('mouseenter', () => {
+    isPaused = true;
+    stopAutoplay();
+  });
+
+  carousel.addEventListener('mouseleave', () => {
+    isPaused = false;
+    startAutoplay();
+  });
+
+  carousel.addEventListener('focusin', () => {
+    isPaused = true;
+    stopAutoplay();
+  });
+
+  carousel.addEventListener('focusout', () => {
+    isPaused = false;
+    startAutoplay();
+  });
+
+  // Touch swipe fluido no mobile e desktop touch
+  viewport.addEventListener(
+    'touchstart',
+    (event) => {
+      if (event.touches.length !== 1) return;
+      normalizeIndexIfCloned();
+      isDragging = true;
+      lockHorizontal = false;
+      startX = event.touches[0].clientX;
+      startY = event.touches[0].clientY;
+      dragDeltaX = 0;
+      stopAutoplay();
+    },
+    { passive: true }
+  );
+
+  viewport.addEventListener(
+    'touchmove',
+    (event) => {
+      if (!isDragging || event.touches.length !== 1) return;
+      const dx = event.touches[0].clientX - startX;
+      const dy = event.touches[0].clientY - startY;
+
+      if (!lockHorizontal) {
+        if (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy)) {
+          lockHorizontal = true;
+        } else if (Math.abs(dy) > 10) {
+          isDragging = false;
+          return;
+        } else {
+          return;
+        }
+      }
+
+      dragDeltaX = dx;
+      renderPosition(false, dragDeltaX);
+    },
+    { passive: true }
+  );
+
+  const finishTouch = () => {
+    if (!isDragging) return;
+    isDragging = false;
+    if (lockHorizontal && Math.abs(dragDeltaX) > 40) {
+      if (dragDeltaX < 0) {
+        nextSlide();
+      } else {
+        prevSlide();
+      }
+    } else {
+      renderPosition(true, 0);
+    }
+    dragDeltaX = 0;
+    lockHorizontal = false;
+    startAutoplay();
+  };
+
+  viewport.addEventListener('touchend', finishTouch, { passive: true });
+  viewport.addEventListener('touchcancel', finishTouch, { passive: true });
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      stopAutoplay();
+    } else {
+      startAutoplay();
+    }
+  });
+
+  window.addEventListener(
+    'resize',
+    () => {
+      renderPosition(false);
+    },
+    { passive: true }
+  );
+
+  renderPosition(false);
+  startAutoplay();
 }
 
 function initFaqAccordion() {
